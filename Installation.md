@@ -1,5 +1,3 @@
-### Installation
-
 SqlRepo is currently available as two NuGet packages
 
 + SqlRepo
