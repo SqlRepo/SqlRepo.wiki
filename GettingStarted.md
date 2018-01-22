@@ -47,10 +47,33 @@ public class GettingStarted
 
     public void DoIt()
     {
-         var repository = this.repositoryFactory.Create<ToDo>("MyConnectionString");
+         var repository = this.repositoryFactory.Create<ToDo>();
          ...
     }
 }
 ```
-So here we have created a repository that allows us to query the ToDo table in our database, which can be connected to using the connection string in our config file named "MyConnectionString".  There are other ways to specify the connection string but this is the simplest.
+So here we have created a repository that allows us to query the ToDo table in our database.
+
+Now we want to get a list of ToDo items.
+
+```csharp
+
+using SqlRepo;
+
+public class GettingStarted
+{
+    private IRepositoryFactory repositoryFactory;
+
+    public GettingStarted(IRepositoryFactory repositoryFactory)
+    {
+        this.repositoryFactory = repositoryFactory;
+    }
+
+    public void DoIt()
+    {
+         var repository = this.repositoryFactory.Create<ToDo>();
+         repository.Query()
+    }
+}
+```
 
