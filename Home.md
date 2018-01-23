@@ -6,5 +6,5 @@ At this point we have only built support for Microsoft SQL Server but we have st
 
 #### Table of Contents
 1. [Installation](Installation "Installing SqlRepo")
-1. [Getting Started](GettingStarted "A quick start to using SqlRep")
+1. [Getting Started](Getting-Started "A quick start to using SqlRep")
 1. [Repository Factory](RepositoryFactory "Details about Repository Factory")
