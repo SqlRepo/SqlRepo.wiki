@@ -154,7 +154,7 @@ We have applied the filter using the Where method.  .  This generates and execut
 
 SELECT [dbo].[ToDo].[Id], [dbo].[ToDo].[Task], [dbo].[ToDo].[CreatedDate]
 FROM [dbo].[ToDo]
-WHERE [dbo].[ToDo].[IsCompleted];
+WHERE [dbo].[ToDo].[IsCompleted] = 0;
 
 ```
 
