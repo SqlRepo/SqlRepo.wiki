@@ -1,13 +1,16 @@
 # Getting Started
-[Installation](#)
-[Basic Query](#)
-[Repository Pattern](#)
+* [Installation](#)
+* [Repository Pattern](#)
+* [Quick Start](#)
 
-# Querying
-[Insert](#)
-[Select](#)
-[Update](#)
-[Delete](#)
+# Basic Querying
+* [Insert](#)
+* [Select](#)
+* [Update](#)
+* [Delete](#)
+
+# Advanced Querying
+* [Joins](#)
 
 # Contributing
-[How To Contribute](#)
+* [How To Contribute](#)
