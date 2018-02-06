@@ -11,6 +11,7 @@
 
 # Advanced
 * [Joins](#)
+* [Transactions](Transactions)
 
 # Contributing
 * [How To Contribute](#)
