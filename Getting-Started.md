@@ -1,17 +1,10 @@
 In this section we will run through a simple scenario to execute a query against your database and retrieve the results.  The full set of CRUD operations available with SqlRepo will be covered in full detail as separate pages in the Wiki.
 
-So the first thing you need to do is install the correct implementation of SqlRepo for your platform.
-```
-    Install-Package SqlRepo.SqlServer
-```
+We strongly recommend that SqlRepo components are provided/obtained through Dependency Injection and we provide a number of packages to help you get setup with this quickly and easily see [IoC](IoC.md) or [Installation](Installation.md) for more information.  However we do recognise that some may not be able or want to use Dependency Injection or just want to try SqlRepo out without all the prepartion.  We also provide a static/singleton wrapper for the RepositoryFactory, which is effectively the entry point for SqlRepo.
 
-The starting point for working with SqlRepo is a Repository Factory.  You could of course instantiate one yourself something like this
+This guide assumes you are using Dependency Injection and that IRepositoryFactory is injected into our GettingStarted component.  For a similar example that does not rely on an Dependency Injection see [Static Factory](Static-Factory.md).
 
-```csharp
-    var repositoryFactory = new RepositoryFactory();
-```
-
-However you are more likely to use IoC and inject the factory (aren't you?) something like this
+The starting point for working with SqlRepo is a Repository Factory (IRepositoryFactory), so our starting point looks something like this.
 
 ```csharp
 
@@ -51,6 +44,7 @@ public class GettingStarted
          ...
     }
 }
+
 ```
 So here we have created a repository that allows us to query the ToDo table in our database.
 
@@ -77,7 +71,8 @@ public class GettingStarted
     }
 }
 ```
-Here we have used the 'Query' method of the repository to create a SelectCommand, which allows you to build and SQL statement using fluent methods.  Like the GO batch separator in T-SQL the Go (or GoAsync) method executes the statement and maps the results to entities.  In this case we have simply created the command and executed it passing the name of a connection string in our config file.  This generates and executes the following SQL stattement.
+
+Here we have used the 'Query' method of the repository to create a SelectCommand, which allows you to build an SQL statement using fluent methods.  Like the GO batch separator in T-SQL the Go (or GoAsync) method executes the statement and maps the results to entities.  In this case we have simply created the command and executed it passing the name of a connection string in our config file.  This generates and executes the following SQL stattement.
 
 ```sql
 
@@ -111,7 +106,7 @@ public class GettingStarted
 
 ```
 
-Here we have specified three members of the ToDo entity that we are interested in using the Select(...) method.  This generates and executes the following SQL stattement.
+Here we have specified three members of the ToDo entity that we are interested in using the Select(...) method.  The Select method can be called as above with a list of member expressions or individually for each member, the result is the same. This generates and executes the following SQL stattement.
 
 ```sql
 
@@ -158,6 +153,6 @@ WHERE [dbo].[ToDo].[IsCompleted] = 0;
 
 ```
 
-So there you have it a quick introduction to the basics of querying data with SqlRepo.  These simple example assume your database and entity model use the same naming convention.  We developed SqlRepo as we were working on a green field project so for us this was the case.  However we realised it may not be so there are ways to specify table and columns names as you use the commands to build your SQL statements and we will cover them in the more detailed documentation.
+So there you have it a quick introduction to the basics of querying data with SqlRepo.  This simple example assume your database and entity model use the same naming convention.  We developed SqlRepo as we were working on a green field project so for us this was the case.  However we realised it may not be so there are ways to specify table and columns names as you use the commands to build your SQL statements and we will cover them in the more detailed documentation.
 
 Until we complete the documentation we strongly recommend you take a look at the unit tests, you will find many examples of using the various components and the generated SQL that is executed in each case.
