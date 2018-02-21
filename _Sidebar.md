@@ -2,8 +2,8 @@
 * [Installation](Installation)
 * [Repository Pattern](#)
 * [Quick Start](Getting-Started)
-* [Static Factory](Static-Factory.md)
-* [IoC](IoC.md)
+* [Static Factory](Static-Factory)
+* [IoC](IoC)
 
 # How-to
 * [Insert](#)
