@@ -1,6 +1,6 @@
 # Getting Started
 * [Installation](Installation)
-* [Repository Pattern](#)
+* [Repository Pattern](Repository-Pattern)
 * [Quick Start](Getting-Started)
 * [Static Factory](Static-Factory)
 * [IoC](IoC)
