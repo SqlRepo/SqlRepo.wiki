@@ -16,8 +16,6 @@
 * [Transactions](Transactions)
 * [Custom SQL](Custom-Sql)
 
-# Performance
-* [Benchmarks](https://github.com/SqlRepo/Benchmarks)
-
-# Contributing
+# Other
 * [How To Contribute](#)
+* [Performance Benchmarks](https://github.com/SqlRepo/Benchmarks)
