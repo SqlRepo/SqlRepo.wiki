@@ -6,8 +6,8 @@
 * [IoC](IoC)
 
 # How-to
-* [Insert](#)
-* [Select](#)
+* [Insert](How-To-Insert)
+* [Select](How-To-Select)
 * [Update](#)
 * [Delete](#)
 
