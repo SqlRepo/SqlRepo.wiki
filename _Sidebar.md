@@ -17,5 +17,5 @@
 * [Custom SQL](Custom-Sql)
 
 # Other
-* [How To Contribute](#)
+* [How To Contribute](How-To-Contribute)
 * [Performance Benchmarks](https://github.com/SqlRepo/Benchmarks)
