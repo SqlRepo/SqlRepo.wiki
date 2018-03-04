@@ -14,6 +14,7 @@
 # Advanced
 * [Joins](#)
 * [Transactions](Transactions)
+* [Custom SQL](Custom-Sql)
 
 # Contributing
 * [How To Contribute](#)
