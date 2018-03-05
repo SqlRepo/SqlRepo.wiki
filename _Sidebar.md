@@ -9,7 +9,7 @@
 # How-to
 * [Insert](How-To-Insert)
 * [Select](How-To-Select)
-* [Update](#)
+* [Update](How-To-Update)
 * [Delete](#)
 
 # Advanced
