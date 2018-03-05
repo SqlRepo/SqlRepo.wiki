@@ -5,12 +5,12 @@ The following code wraps both insert commands inside the transaction, if there i
 ```csharp
 using (var transaction = new TransactionScope())
 {
-    var customer = _repositoryFactory.Create<Customer>()
+    var customer = this.repositoryFactory.Create<Customer>()
         .Insert()
         .With(e => e.Name, "CustomerName")
         .Go(); 
 
-    var customerAddress = _repositoryFactory.Create<CustomerAddress>()
+    var customerAddress = this.repositoryFactory.Create<CustomerAddress>()
         .Insert()
         .With(e => e.CustomerId, customer.Id)
         .With(e => e.Postcode, "ABC-123")

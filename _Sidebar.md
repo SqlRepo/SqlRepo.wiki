@@ -1,8 +1,9 @@
 # Getting Started
-* [Installation](Installation)
+* [Getting Started (IoC)](Getting-Started-IoC)
+* [Getting Started (Static Factory)](Getting-Started-Static-Factory)
+* [Connection Providers](Connection-Providers)
+* [Package Installation](Package-Installation)
 * [Repository Pattern](Repository-Pattern)
-* [Quick Start](Getting-Started)
-* [Static Factory](Static-Factory)
 * [IoC](IoC)
 
 # How-to
