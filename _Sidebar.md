@@ -11,11 +11,12 @@
 * [Select](How-To-Select)
 * [Update](#)
 * [Delete](#)
+* [Execute Stored Procedures](How-To-Execute-SP)
+* [Execute Adhoc SQL](How-To-Execute-Sql)
 
 # Advanced
 * [Joins](#)
 * [Transactions](Transactions)
-* [Custom SQL](Custom-Sql)
 
 # Other
 * [How To Contribute](How-To-Contribute)
