@@ -124,4 +124,9 @@ or
 ```bash
     dotnet-install-package SqlRepo.Testing.NSubstitute
 ```
- 
+
+Now in your tests you can make assertions like these:
+```csharp
+    selectStatement.ReceivedWhereEquals("Name", expectedName);
+    selectStatement.ReceivedAndIn("Status", new []{"Active", "Pending"});
+``` 
