@@ -300,4 +300,4 @@ WHERE [dbo].[ToDo].[IsCompleted] = 0;
 
 So there you have it a quick introduction to the basics of querying data with SqlRepo.  This simple example assumes your database and entity model use the same naming convention.  We developed SqlRepo as we were working on a green field project so for us this was the case.  However we realised it may not be so there are ways to specify table and columns names as you build your SQL statements and we will cover them in the more detailed documentation.
 
-Until we complete the documentation we strongly recommend you take a look at the unit tests, you will find many examples of using the various components and the generated SQL that is executed in each case.
+For examples of using Ninject or Microsoft Dependency Injection (AKA ServiceCollection) take a look at the simple demo projects for these packages in the project source
