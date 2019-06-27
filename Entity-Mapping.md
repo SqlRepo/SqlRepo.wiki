@@ -5,8 +5,10 @@ In the first versions of SqlRepo we only mapped value typed members of entities 
 
 From v3 you can use testable Entity Mapping Profiles to override the default behaviour, which remains as before through the DefaultEntityMappingProfile that is used if you do nothing to change it.  It was important to maintain backward compatibility so we provide this default profile.
 
-### How do you this feature?
-The feature is only available with the following types that return entities on execution
+### Using an Entity Mapping Profile
+Before we get into the complexities of creating Entity Mapping Profiles, we will look at how you use them.
+
+Entity Mapping Profiles can only be used with the following types as they are the only ones that return entities on execution
 * SelectStatement
 * InsertStatement
 * ExecuteQueryProcedureStatement
@@ -24,5 +26,9 @@ var entityMappingProfile = new EntityMappingProfile<ToDo>();
 var result = selectStatement.UsingMappingProfile(entityMappingProfile)
                             .Go();
 ```
-  
+
+Other than the method you use to create the statement to be executed from a Repository, using an Entity Mapping Profile is identical for the four statement types mentioned.
+
+### Creating Entity Mapping Profiles
+
 
