@@ -17,6 +17,7 @@
 # Advanced
 * [Joins](#)
 * [Transactions](Transactions)
+* [Entity Mapping](Entity-Mapping)
 
 # Other
 * [How To Contribute](How-To-Contribute)
