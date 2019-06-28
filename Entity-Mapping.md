@@ -30,5 +30,54 @@ var result = selectStatement.UsingMappingProfile(entityMappingProfile)
 Other than the method you use to create the statement to be executed from a Repository, using an Entity Mapping Profile is identical for the four statement types mentioned.
 
 ### Creating Entity Mapping Profiles
+An Entity Mapping Profile is a generic object that allows you to configure how an IEntityMapper should map the data set retrieved from a database into your entity types.  Whilst you can simply create an instance using the constructor directly like this:
 
+```csharp
+var entityMappingProfile = new EntityMappingProfile<ToDo>();
+```
+We recommend injecting IEntityMappingProfileFactory into your services and components to support mocking and testing.  In this case you create your profile like this:
+
+```csharp
+var entityMappingProfile = this.entityMappingProfileFactory.Create<ToDo>();
+```
+
+Once you have an Entity Mapping Profile instance you have a fluent interface that allows you to configure how the data columns in a data set should be mapped to members of your entities.  For members of the entity that are typed using the primitive types you can map by Column Name or Column Index.  For reference types or collections you provide a separate Entity Mapping Profile.  Through this "nesting" of Entity Mapping Profiles you can map the most complex entity graphs.  Lets look at some examples.
+
+Assuming we have the following types:
+
+```csharp
+public enum Gender
+{
+  Male,
+  Female
+}
+
+public class Address
+{
+  public string Line1 { get; set; }
+  public string Line2 { get; set; }
+  public string PostCode { get; set; }
+  public string Region { get; set; }
+  public string Town { get; set; }
+}
+
+public class Location
+{
+  public double Latitude { get; set; }
+  public double Longitude { get; set; }
+  public string Town { get; set; }
+}
+
+public class Person
+{
+  public IEnumerable<Person> Children { get; set; }
+  public DateTime DateOfBirth { get; set; }
+  public Address[] Addresses { get; set; }
+  public Gender Gender { get; set; }
+  public int Id { get; set; }
+  public Location Location { get; set; }
+  public string Name { get; set; }
+}
+
+```
 
