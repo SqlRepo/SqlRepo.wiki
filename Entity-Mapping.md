@@ -1,5 +1,3 @@
-NB: The feature documented in this page is only available in version 3, which will be released as soon as the pending pull request has been approved by all maintainers.  There are a lot of changes to review so it may take a short while so be patient.  In the mean time feel free to comment on what you see here.
-
 ## Entity Mapping
 In the first versions of SqlRepo we only mapped value typed members of entities based on member names.  This meant that you had to make sure column names in the result set matched the property and field names of the target entity.  It also meant that you had to execute separate queries to populate reference members and collections.
 
